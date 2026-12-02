@@ -1,0 +1,29 @@
+HARMONY HEALS — SUPPLIED PHOTO AND LOGO TITLES
+
+All images were extracted from the supplied Drive folder and verified
+against the original downloaded bytes. Original titles are listed below.
+Only characters forbidden in Windows filenames have been removed.
+
+full display (maybe homepage image?).png
+  File: logo/full display (maybe homepage image).png
+
+horizontal1.png
+  File: logo/horizontal1.png
+
+logo no text.png
+  File: logo/logo no text.png
+
+vertical1.png
+  File: logo/vertical1.png
+
+about dr TH.JPG
+  File: about dr TH.JPG
+
+what does MT work on.jpg
+  File: what does MT work on.jpg
+
+what is MT option 1.jpg
+  File: what is MT option 1.jpg
+
+what is MT option 2.jpg
+  File: what is MT option 2.jpg
