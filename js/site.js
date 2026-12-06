@@ -92,7 +92,7 @@
 
       // Small groups reveal once, without pinning or altering scrolling.
       const groups = [
-        '.intro-grid > *, .about-preview .about-grid > *',
+        '.intro-grid > :not(.section-marker), .intro-grid .section-marker > *, .about-preview .about-grid > *',
         '.section-heading > *, .editorial-grid > *',
         '.support-links > *, .works-list > *, .methods-grid > *',
         '.sessions-grid > div:first-child, .session-options > article',
